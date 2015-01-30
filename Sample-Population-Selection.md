@@ -8,8 +8,8 @@
 * `client_provider` Client Internet Service Provider (ASN Match with hardcoded shortcuts)
 
 ## Rules
-* Only one value per qualifier
-* Must have at least one qualifier – can have all qualifiers
+* Qualifiers with more than one value will be treated as datasets.
+* Must have at least `start_time` and `duration` qualifiers – can have all qualifiers
 * Selectors with multiple qualifiers are processed with a logical AND between them
 
 ## Selector File
