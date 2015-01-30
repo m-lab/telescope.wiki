@@ -4,6 +4,7 @@
 * `start_times` Datetime that the sample begins ("YYYY-MM-DDTHH:mm:SSZ")
 * `duration` Number of days to cover within the sample
 * `sites` M-Lab site
+* `site_countries` M-Lab sites in country (ISO Alpha-2)
 * `client_countries` Client country (ISO Alpha-2)
 * `client_providers` Client Internet Service Provider (ASN Match with hardcoded shortcuts)
 
