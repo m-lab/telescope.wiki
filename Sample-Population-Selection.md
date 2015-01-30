@@ -1,11 +1,11 @@
 
 
 ## Population Qualifications
-* `start_time` Datetime that the sample begins ("YYYY-MM-DDTHH:mm:SSZ")
+* `start_times` Datetime that the sample begins ("YYYY-MM-DDTHH:mm:SSZ")
 * `duration` Number of days to cover within the sample
-* `site` M-Lab site
-* `country` Client country (ISO Alpha-2)
-* `client_provider` Client Internet Service Provider (ASN Match with hardcoded shortcuts)
+* `sites` M-Lab site
+* `client_countries` Client country (ISO Alpha-2)
+* `client_providers` Client Internet Service Provider (ASN Match with hardcoded shortcuts)
 
 ## Rules
 * Qualifiers with more than one value will be treated as datasets.
