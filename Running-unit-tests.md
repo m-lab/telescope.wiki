@@ -1,7 +1,7 @@
 To run all unit tests in Telescope, run the following command from the project root:
 
 ```
-python -m unittest discover . '*_test.py'
+python -m unittest discover
 ```
 
 To run these tests automatically before each commit, run the following command from the root of your repository:
